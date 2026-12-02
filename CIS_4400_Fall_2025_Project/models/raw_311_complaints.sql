@@ -4,10 +4,7 @@
 WITH union_311 AS
 (
    SELECT *
-   FROM  `NYC_311_Complaints.bicycle_complaints_2014`
-   UNION DISTINCT
-   SELECT *
-   FROM  `NYC_311_Complaints.bicycle_complaints_2015`
+   FROM  `NYC_311_Complaints.NYC_311_complaint_data_all_2025`
 )
 SELECT *, current_timestamp() as loaded_at
 FROM union_311  
