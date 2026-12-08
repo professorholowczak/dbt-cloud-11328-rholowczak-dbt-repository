@@ -33,8 +33,8 @@ SUM(number_of_pedestrians_killed) AS number_of_pedestrians_killed,
 SUM(number_of_cyclist_injured) AS number_of_cyclist_injured,
 SUM(number_of_cyclist_killed) AS number_of_cyclist_killed,
 SUM(number_of_motorist_injured) AS number_of_motorist_injured,
-SUM(number_of_motorist_killed) AS number_of_motorist_killed
-COUNT(*) AS complaint_count
+SUM(number_of_motorist_killed) AS number_of_motorist_killed,
+COUNT(*) AS number_of_collisions
 FROM   all_collisions ac 
        INNER JOIN mvc_vehicle_type_dimension vt 
          USING (vehicle_type_code1, vehicle_type_code2, vehicle_type_code_3, vehicle_type_code_4, vehicle_type_code_5)
