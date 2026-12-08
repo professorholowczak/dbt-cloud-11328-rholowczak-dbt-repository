@@ -27,7 +27,7 @@ date_dimension AS
 ),
 all_complaints AS
 (
-   SELECT * FROM  {{ ref('raw_311_complaints_street_conditions') }}
+   SELECT * FROM  {{ ref('raw_311_complaints') }}
 )
 SELECT ad.agency_dim_id, ctd.complaint_type_dim_id, ld.location_dim_id,
         cd.channel_dim_id, dd.date_dim_id, COUNT(*) AS complaint_count
