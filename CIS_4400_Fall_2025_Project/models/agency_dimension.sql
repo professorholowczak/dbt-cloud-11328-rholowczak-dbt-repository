@@ -2,7 +2,7 @@
 WITH agency_columns AS
 ( 
      SELECT DISTINCT agency, agency_name
-     FROM {{ ref('raw_311_complaints_street_conditions') }}
+     FROM {{ ref('raw_311_complaints') }}
      ORDER BY 1, 2
 )
 SELECT 
