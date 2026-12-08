@@ -3,7 +3,7 @@
 
 WITH union_311 AS
 (
-   SELECT *
+   SELECT * EXCEPT (due_date)
    FROM  `NYC_311_Complaints.NYC_311_complaint_data_all_2025`
    WHERE  complaint_type = 'Street Condition'
 )
